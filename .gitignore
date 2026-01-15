@@ -1,0 +1,13 @@
+# Node
+node_modules/
+.env
+
+# .NET
+bin/
+obj/
+
+# Firebase secrets
+backend/serviceAccount.json
+
+
+vendorcredit-loan-app.sln
